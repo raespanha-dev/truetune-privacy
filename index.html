@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — TrueTune</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #121212;
+      --card: #1E1E20;
+      --border: #2E2E32;
+      --text: #F5F5F5;
+      --muted: #A0A0A5;
+      --accent: #4E9A7E;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 56px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      line-height: 1.6;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+    }
+    h1 { margin: 0 0 6px; font-size: 1.75rem; font-weight: 600; }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 24px; }
+    h2 { margin: 24px 0 8px; font-size: 1.15rem; font-weight: 600; color: var(--accent); }
+    p, li { color: var(--text); font-size: 0.97rem; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    code {
+      background: #18181A;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 1px 6px;
+      font-size: 0.88rem;
+    }
+    a { color: var(--accent); }
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy for TrueTune</h1>
+    <div class="meta">
+      App Package: <code>com.truetune.calibration</code> &middot; Effective Date: December 3, 2026
+    </div>
+
+    <p>
+      TrueTune is an acoustic room-calibration utility for home theater speaker setups.
+      Your privacy is respected by design: all audio measurement and signal processing run
+      <strong>locally on your device</strong>, and TrueTune does not collect, sell, or share personal data.
+    </p>
+
+    <h2>1. Microphone Permission (<code>RECORD_AUDIO</code>)</h2>
+    <p>
+      TrueTune requests access to your device microphone strictly to measure test sweeps
+      played by your speakers during an active calibration or verification session.
+    </p>
+    <ul>
+      <li>Audio samples are processed solely in temporary device memory (RAM).</li>
+      <li>No microphone audio is saved to permanent storage, uploaded to external servers, or shared with third parties.</li>
+      <li>Recording stops immediately when the measurement completes or is canceled.</li>
+    </ul>
+
+    <h2>2. Local Wi-Fi &amp; Network Access</h2>
+    <p>
+      TrueTune uses network permissions (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>,
+      <code>ACCESS_WIFI_STATE</code>, <code>CHANGE_WIFI_MULTICAST_STATE</code>) exclusively to:
+    </p>
+    <ul>
+      <li>Discover compatible speakers and TV/Cast receivers on your local Wi-Fi network (SSDP/mDNS).</li>
+      <li>Stream the calibration test video from your phone to your TV/Cast device over your local network.</li>
+      <li>Apply acoustic timing and EQ calibration parameters directly to your speaker on your local network.</li>
+    </ul>
+
+    <h2>3. Local Data Storage</h2>
+    <p>
+      TrueTune stores your room speaker distances, listening spot names, and calibration profiles
+      locally on your device using Android <code>SharedPreferences</code>. You can delete individual
+      profiles at any time inside the app, and all stored preferences are removed when you uninstall the app.
+    </p>
+
+    <h2>4. Third-Party Analytics, Ads &amp; Data Sharing</h2>
+    <p>
+      TrueTune contains no advertising SDKs, no third-party analytics trackers, and does not
+      transmit user data off your local network.
+    </p>
+
+    <h2>5. Children's Privacy</h2>
+    <p>
+      TrueTune does not knowingly collect any personal information from anyone, including children under 13.
+    </p>
+
+    <h2>6. Contact</h2>
+    <p>
+      If you have questions about this Privacy Policy, please contact:
+      <a href="mailto:raphael.espanha.dev@gmail.com">raphael.espanha.dev@gmail.com</a>
+    </p>
+
+    <footer>
+      TrueTune is an independent utility and is not affiliated with, endorsed by, or sponsored by Sonos, Inc. or Google LLC.
+    </footer>
+  </main>
+</body>
+</html>
